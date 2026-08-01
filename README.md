@@ -150,5 +150,8 @@ $ spring init --build=gradle --java-version=1.8 --dependencies=data-jpa spring-b
 - https://docs.spring.io/spring-boot/docs/current/reference/html/howto-traditional-deployment.html
 - https://docs.spring.io/spring-boot/docs/current/reference/html/cloud-deployment.html
 
+#### Developer Utilities
+- [Universal AI Clipboard Vision](https://github.com/1himanshu1804442/antigravity-clipboard-vision) by @1himanshu1804442 - A high-productivity multi-IDE screenshot visual debugging utility for Spring Boot backend and React frontend developers to debug logs, stack traces, and UI snippets directly from the system clipboard without saving temporary files.
+
 #### Spring Boot Book
 - https://www.manning.com/books/spring-boot-in-practice
