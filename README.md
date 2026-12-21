@@ -104,6 +104,7 @@ $ spring init --build=gradle --java-version=1.8 --dependencies=data-jpa spring-b
 - http://vojtechruzicka.com/field-dependency-injection-considered-harmful/
 
 #### Spring Boot Test
+- [Mockatoo Spring Boot OAuth2 Testing Guide](https://mockatoo.globalunderdog.com/docs/spring-boot) - Test Spring Security `oauth2Login` against a free hosted mock OAuth/OIDC provider without `@WithMockUser` or real OAuth apps.
 - https://docs.spring.io/spring-boot/docs/current/reference/html/boot-features-testing.html
 - https://spring.io/blog/2016/04/15/testing-improvements-in-spring-boot-1-4
 - https://docs.spring.io/spring/docs/current/spring-framework-reference/html/integration-testing.html
